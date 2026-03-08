@@ -1,0 +1,21 @@
+# Build outputs
+out/
+build/
+bin/
+
+# Compiled artifacts
+*.o
+*.obj
+*.exe
+*.out
+battleship
+battleship.exe
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors/IDEs
+.vscode/
+.idea/
+*.iml
